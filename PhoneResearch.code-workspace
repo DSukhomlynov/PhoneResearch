@@ -1,0 +1,9 @@
+{
+  "folders": [
+    { "name": "PhoneResearch", "path": "." }
+  ],
+  "settings": {
+    "files.encoding": "utf8",
+    "[markdown]": { "editor.wordWrap": "on" }
+  }
+}
