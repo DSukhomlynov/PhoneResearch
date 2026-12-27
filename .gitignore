@@ -5,6 +5,8 @@
 /data/snapshots/
 /exports/*
 !/exports/.gitkeep
+/.tracker/
+/tests/08-v4/ui-*.png
 
 # Локальные инструкции, записи обсуждений и персональные сценарии.
 # Открытая документация находится в .github/README.md и docs/public/.

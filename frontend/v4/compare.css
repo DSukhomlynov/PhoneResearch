@@ -1,0 +1,85 @@
+/* Таблица каталога и сравнение используют общие цвета и типографику каталога. */
+#pr-showroom .cm-panel {min-width:0; overflow:hidden; container-type:inline-size}
+#pr-showroom .cm-panel .tablewrap {overscroll-behavior-inline:contain; scrollbar-color:var(--rule) transparent}
+#pr-showroom .cm-panel .tablewrap:focus-visible {outline:2px solid var(--blue); outline-offset:-2px}
+#pr-showroom .cm-panel table {border-collapse:separate; border-spacing:0; font-variant-numeric:tabular-nums}
+#pr-showroom .cm-panel :is(td,th) {padding:10px; line-height:1.4}
+#pr-showroom .cm-panel tbody tr:last-child :is(td,th) {border-bottom:0}
+#pr-showroom .cm-catalog {--pin:214px}
+#pr-showroom .cm-panel .cm-label {position:sticky; left:0; z-index:1; background:var(--sheet); border-right:1px solid var(--rule)}
+#pr-showroom .cm-catalog .cm-label {width:var(--pin); min-width:var(--pin); max-width:var(--pin)}
+#pr-showroom .cm-catalog .cm-fixed-price {position:sticky; right:0; background:var(--sheet); border-left:1px solid var(--rule); min-width:101px; max-width:165px}
+#pr-showroom .cm-phone-price {display:none}
+#pr-showroom .cm-price-row+.cm-price-row {margin-top:7px}
+#pr-showroom .cm-price-row .link {white-space:nowrap}
+#pr-showroom .cm-catalog .cm-fixed-price .link {text-align:left; font-weight:650}
+#pr-showroom .cm-catalog .cm-cell {min-width:90px; max-width:22em}
+#pr-showroom .cm-catalog td.cm-cell {font-size:13px}
+#pr-showroom .cm-catalog tbody tr:hover :is(th,td) {background:var(--canvas)}
+#pr-showroom .cm-name {display:flex; align-items:center; gap:9px; min-width:0; font-size:13px; font-weight:600; color:var(--ink)}
+#pr-showroom .cm-name .picture {width:40px; flex:none; min-height:48px}
+#pr-showroom .cm-name .picture :is(svg,img) {display:block; max-width:40px; max-height:55px; object-fit:contain}
+#pr-showroom .cm-name .picture .diagram small {display:none}
+#pr-showroom .cm-name .link {text-align:left; min-width:0}
+#pr-showroom .cm-name .muted {font-weight:400}
+#pr-showroom .cm-label .tools {gap:4px 10px; margin-top:6px}
+#pr-showroom .cm-label .tools button {font-size:12px}
+#pr-showroom .cm-note {display:block; margin-top:5px; font-size:12px; font-weight:500; line-height:1.4}
+#pr-showroom .cm-panel .cm-tip {padding:9px 12px; margin:0; line-height:1.5; color:var(--sub); font-size:12px}
+#pr-showroom .cm-panel .cm-unknown {color:var(--sub); font-weight:400}
+#pr-showroom .cm-panel .cm-ref {font-size:11px; color:var(--sub); font-weight:400}
+#pr-showroom .cm-head .dropdown {max-width:100%; min-width:0}
+#pr-showroom .cm-head select {min-width:0; max-width:100%; text-overflow:ellipsis}
+#pr-showroom .cm-edit {padding:0 12px 13px; border-bottom:1px solid var(--rule)}
+#pr-showroom .cm-order {padding:0; margin:0 0 12px; list-style:none; max-height:265px; overflow:auto; scrollbar-gutter:stable}
+#pr-showroom .cm-order li {display:flex; align-items:center; gap:4px; border-bottom:1px solid var(--rule); padding:4px 0}
+#pr-showroom .cm-order label {flex:1; overflow-wrap:anywhere}
+#pr-showroom .cm-order button {border:1px solid var(--rule); border-radius:7px; width:32px; height:32px; font-size:17px; line-height:1; color:var(--blue)}
+#pr-showroom .cm-edit .choices {display:flex; gap:6px; flex-wrap:wrap; margin:8px 0 14px; max-height:220px; overflow:auto; padding:4px}
+#pr-showroom .cm-edit .choices button {flex:0 1 auto; font-size:12px; padding:5px 10px; overflow-wrap:anywhere}
+#pr-showroom .cm-edit .cm-group {padding:5px 0; font-size:13px; font-weight:600}
+#pr-showroom .cm-edit input[type=text] {min-width:0; width:min(100%,230px); padding:8px 10px; font-size:13px; border:1px solid var(--rule); border-radius:9px; background:var(--sheet)}
+#pr-showroom .cm-edit .cm-error {color:var(--err); margin-top:6px; font-size:13px}
+#pr-showroom .cm-matrix {table-layout:fixed}
+#pr-showroom .cm-matrix .cm-label {width:175px; font-weight:550}
+#pr-showroom .cm-matrix :is(td,th) {font-size:13px}
+#pr-showroom .cm-matrix .cm-product {vertical-align:top; font-weight:400; color:var(--ink)}
+#pr-showroom .cm-product .picture {width:100%; min-height:100px; margin:6px 0}
+#pr-showroom .cm-product .picture :is(img,svg) {display:block; height:100px; width:auto; max-width:100%; object-fit:contain; margin:auto}
+#pr-showroom .cm-product .price {font-size:17px; margin-top:4px; white-space:normal}
+#pr-showroom .cm-product .split {gap:4px}
+#pr-showroom .cm-product .cm-remove {margin-left:auto; min-height:28px; min-width:28px}
+#pr-showroom .cm-product .grade {white-space:normal; padding:3px 5px; font-size:12px}
+#pr-showroom .cm-matrix .cm-summary {vertical-align:top; font-size:13px}
+#pr-showroom .cm-summary div+div {margin-top:4px}
+#pr-showroom .cm-win {color:var(--good); font-weight:550}
+#pr-showroom .cm-matrix .cm-changed {background:var(--wash)}
+#pr-showroom .cm-matrix .cm-section {padding:0; background:var(--canvas)}
+#pr-showroom .cm-section button {justify-content:space-between; width:100%; padding:10px; gap:6px; font-size:13px; font-weight:600; color:var(--ink)}
+#pr-showroom .cm-section [aria-expanded=true] svg {transform:rotate(180deg)}
+#pr-showroom .cm-navigator {display:flex; align-items:center; gap:7px; flex-wrap:wrap}
+#pr-showroom .cm-navigator button {min-width:36px; min-height:34px}
+#pr-showroom .cm-panel .cm-blank {padding:24px 12px; text-align:center; color:var(--sub)}
+@container (max-width:600px) {
+ #pr-showroom .cm-catalog {--pin:162px}
+ #pr-showroom .cm-catalog .cm-fixed-price {display:none}
+ #pr-showroom .cm-phone-price {display:block; margin-top:4px}
+ #pr-showroom .cm-catalog :is(th,td) {padding:8px}
+ #pr-showroom .cm-name .picture {display:none}
+ #pr-showroom .cm-matrix .cm-label {width:25%; position:static}
+ #pr-showroom .cm-matrix :is(th,td) {padding:8px 6px; font-size:12px}
+ #pr-showroom .cm-product .picture {min-height:76px}
+ #pr-showroom .cm-product .picture :is(img,svg) {height:80px}
+ #pr-showroom .cm-product .price {font-size:14px}
+ #pr-showroom .cm-product .grade {font-size:11px}
+ #pr-showroom .cm-product .link {font-size:12px}
+ #pr-showroom .cm-matrix .cm-summary {font-size:12px}
+}
+@container (max-width:355px) {
+ #pr-showroom .cm-catalog {--pin:136px}
+ #pr-showroom .cm-matrix .cm-label {width:24%}
+ #pr-showroom .cm-matrix :is(th,td) {padding:7px 4px}
+ #pr-showroom .cm-product .cm-remove {min-width:24px; min-height:24px}
+ #pr-showroom .cm-product .split {align-items:flex-start}
+ #pr-showroom .cm-product .grade.dim {max-width:calc(100% - 28px)}
+}

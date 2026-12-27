@@ -1,0 +1,4 @@
+platform,seller,external_id,model,ram_gb,storage_gb,color,condition,amount,currency,available,import_offer,delivery_ua,taxes_included
+shop.example,Учебный магазин,S1,Example One,8,256,Blue,new,15500,UAH,true,false,true,
+shop.example,Учебный магазин,S2,Example One,8,256,Black,new,14900,UAH,true,false,true,
+abroad.example,Учебный импорт,I1,Example Two,12,512,Black,new,300,EUR,true,true,true,false
